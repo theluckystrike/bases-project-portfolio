@@ -1,0 +1,22 @@
+{
+	"id": "bases-project-portfolio",
+	"name": "Bases Project Portfolio",
+	"version": "1.0.0",
+	"changes": [
+		"Initial release of Bases Project Portfolio."
+	],
+	"tip": "Run Open project portfolio dashboard from the command palette to review RAG badges, budget-vs-actual bars, and your consolidated risk register.",
+	"thanks": "Hi, I am Michael, a solo developer in Poland. Bases Project Portfolio is part of the NoteMods collection of focused local-first tools. Thank you for trying it in your vault.",
+	"related": [
+		{
+			"id": "bases-okr-tracker",
+			"name": "Bases OKR Tracker",
+			"blurb": "Track quarterly objectives, weighted key results, and automatic confidence scoring over Bases files."
+		},
+		{
+			"id": "bases-subscription-audit",
+			"name": "Bases Subscription Audit",
+			"blurb": "Normalize recurring SaaS and personal subscriptions with renewal alerts and savings audits."
+		}
+	]
+}
